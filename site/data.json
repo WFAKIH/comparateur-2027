@@ -3343,7 +3343,7 @@
       "Candidat": "Fabien Roussel",
       "Parti": "PCF",
       "Thème": "Pouvoir d’achat",
-      "Promesse (reformulation fidèle)": "Revaloriser salaires et pensions au-delà des prix",
+      "Promesse (reformulation fidèle)": "Exiger des hausses de salaires et de pensions",
       "Statut documentaire": "Discours et orientations PCF — projet individuel à préciser",
       "Date publication": "2026-09",
       "Public concerné": "Salariés et retraités",
@@ -3355,7 +3355,7 @@
       "Conditions de réalisation": "Montant, mécanisme et financement",
       "Information manquante": "Engagement présidentiel précis non encore établi",
       "URL primaire": "https://www.pcf.fr/fete_de_lhumanite_2026_discours_de_fabien_roussel",
-      "Date contrôle": "2026-11-18"
+      "Date contrôle": "2026-11-29"
     },
     {
       "ID": "P0164",
@@ -6199,6 +6199,63 @@
       "URL primaire": "https://www.avecretailleau.fr/projet/mesure/permettre-aux-agriculteurs-de-stocker-l-eau",
       "Date contrôle": "2026-11-28",
       "Presse / contre-expertise": ""
+    },
+    {
+      "ID": "P0307",
+      "Candidat": "Nicolas Dupont-Aignan",
+      "Parti": "DLF",
+      "Thème": "Culture",
+      "Promesse (reformulation fidèle)": "Remplacer le pass culture par un « ticket découverte culturelle » annuel pour les jeunes de 14 à 18 ans, donnant droit à deux options parmi cinéma (art et essai), théâtre, exposition, concert (musique classique) ou monument historique",
+      "Statut documentaire": "Programme du parti (page Projet du site officiel Debout La France, dernière modification 2026-11-13)",
+      "Date publication": "2026-11-13",
+      "Public concerné": "Jeunes de 14 à 18 ans",
+      "Nature du chiffrage": "Non chiffré",
+      "Période / unité": "ND",
+      "Fiabilité du montant": "ND",
+      "Financement revendiqué": "Non affecté",
+      "Voie juridique": "Loi selon dispositif",
+      "Conditions de réalisation": "Non précisées par la source",
+      "Information manquante": "Coût non chiffré par la source",
+      "URL primaire": "https://www.debout-la-france.fr/projet/culture-patrimoine/",
+      "Date contrôle": "2026-11-29"
+    },
+    {
+      "ID": "P0308",
+      "Candidat": "Nicolas Dupont-Aignan",
+      "Parti": "DLF",
+      "Thème": "Transports",
+      "Promesse (reformulation fidèle)": "Renationaliser les autoroutes sans verser d'indemnité aux sociétés concessionnaires, stopper les hausses de péages et les supprimer à l'horizon 2030, l'entretien étant financé par une taxe sur les camions étrangers empruntant le réseau",
+      "Statut documentaire": "Programme du parti (page Projet du site officiel Debout La France, dernière modification 2026-10-15)",
+      "Date publication": "2026-10-15",
+      "Public concerné": "Automobilistes et sociétés concessionnaires",
+      "Nature du chiffrage": "Non chiffré",
+      "Période / unité": "Horizon 2030 pour la suppression des péages",
+      "Fiabilité du montant": "ND",
+      "Financement revendiqué": "Taxe sur les camions étrangers empruntant le réseau autoroutier",
+      "Voie juridique": "Loi selon dispositif",
+      "Conditions de réalisation": "Non précisées par la source",
+      "Information manquante": "Coût de la reprise et recettes de la taxe non chiffrés par la source",
+      "URL primaire": "https://www.debout-la-france.fr/projet/transport-automobilistes/",
+      "Date contrôle": "2026-11-29"
+    },
+    {
+      "ID": "P0309",
+      "Candidat": "Nicolas Dupont-Aignan",
+      "Parti": "DLF",
+      "Thème": "Transports",
+      "Promesse (reformulation fidèle)": "Supprimer l'interdiction des véhicules thermiques à l'horizon 2035 imposée par l'Union européenne",
+      "Statut documentaire": "Programme du parti (page Projet du site officiel Debout La France, dernière modification 2026-10-15)",
+      "Date publication": "2026-10-15",
+      "Public concerné": "Automobilistes et industrie automobile",
+      "Nature du chiffrage": "Sans incidence budgétaire",
+      "Période / unité": "ND",
+      "Fiabilité du montant": "ND",
+      "Financement revendiqué": "Non affecté",
+      "Voie juridique": "Négociation au niveau de l'Union européenne",
+      "Conditions de réalisation": "Non précisées par la source",
+      "Information manquante": "",
+      "URL primaire": "https://www.debout-la-france.fr/projet/transport-automobilistes/",
+      "Date contrôle": "2026-11-29"
     }
   ],
   "inventaire": [
@@ -16031,7 +16088,7 @@
     }
   ],
   "meta": {
-    "edition": "2026-11-28",
+    "edition": "2026-11-29",
     "source_classeur": "audit_presidentielle_2027_programmes_votes.xlsx",
     "titre": "Présidentielle 2027 — Explorateur de programmes",
     "avertissement": "Périmètre partiel, extrait d’un audit manuel. Aucun classement ni jugement global des candidats."
