@@ -7735,6 +7735,63 @@
       "Information manquante": "Montant des recettes attendues, calendrier",
       "URL primaire": "https://www.avecretailleau.fr/projet/mesure/donner-a-l-universite-les-moyens-de-son-ambition",
       "Date contrôle": "2026-12-15"
+    },
+    {
+      "ID": "P0387",
+      "Candidat": "Nicolas Dupont-Aignan",
+      "Parti": "Debout la France",
+      "Thème": "Sécurité",
+      "Promesse (reformulation fidèle)": "Instaurer une peine de perpétuité réelle et non modifiable et soumettre à référendum le rétablissement de la peine de mort pour les meurtres d’enfants",
+      "Statut documentaire": "Programme du parti (Debout la France), article « Projet 2027 » du site officiel, non daté ; non encore confirmé comme promesse du candidat dans une déclaration de campagne",
+      "Date publication": "2026-12-15",
+      "Public concerné": "",
+      "Nature du chiffrage": "Sans incidence budgétaire",
+      "Période / unité": "",
+      "Fiabilité du montant": "",
+      "Financement revendiqué": "",
+      "Voie juridique": "Référendum",
+      "Conditions de réalisation": "",
+      "Information manquante": "",
+      "URL primaire": "https://www.debout-la-france.fr/projet/justice/",
+      "Date contrôle": "2026-12-16"
+    },
+    {
+      "ID": "P0388",
+      "Candidat": "Nicolas Dupont-Aignan",
+      "Parti": "Debout la France",
+      "Thème": "Institutions",
+      "Promesse (reformulation fidèle)": "Rétablir par référendum, dans la Constitution, la primauté du droit français sur toute norme européenne",
+      "Statut documentaire": "Programme du parti (Debout la France), article « Projet 2027 » du site officiel, non daté ; non encore confirmé comme promesse du candidat dans une déclaration de campagne",
+      "Date publication": "2026-12-15",
+      "Public concerné": "",
+      "Nature du chiffrage": "Sans incidence budgétaire",
+      "Période / unité": "",
+      "Fiabilité du montant": "",
+      "Financement revendiqué": "",
+      "Voie juridique": "Référendum",
+      "Conditions de réalisation": "",
+      "Information manquante": "",
+      "URL primaire": "https://www.debout-la-france.fr/projet/justice/",
+      "Date contrôle": "2026-12-16"
+    },
+    {
+      "ID": "P0389",
+      "Candidat": "Nicolas Dupont-Aignan",
+      "Parti": "Debout la France",
+      "Thème": "Immigration",
+      "Promesse (reformulation fidèle)": "Supprimer le droit du sol par référendum, tout en maintenant la possibilité de devenir français par naturalisation",
+      "Statut documentaire": "Programme du parti (Debout la France), article « Projet 2027 » du site officiel, non daté ; non encore confirmé comme promesse du candidat dans une déclaration de campagne",
+      "Date publication": "2026-12-15",
+      "Public concerné": "",
+      "Nature du chiffrage": "Sans incidence budgétaire",
+      "Période / unité": "",
+      "Fiabilité du montant": "",
+      "Financement revendiqué": "",
+      "Voie juridique": "Référendum",
+      "Conditions de réalisation": "",
+      "Information manquante": "",
+      "URL primaire": "https://www.debout-la-france.fr/projet/immigration-et-assimilation/",
+      "Date contrôle": "2026-12-16"
     }
   ],
   "inventaire": [
@@ -27386,7 +27443,7 @@
     }
   ],
   "meta": {
-    "edition": "2026-12-15",
+    "edition": "2026-12-16",
     "source_classeur": "audit_presidentielle_2027_programmes_votes.xlsx",
     "titre": "Présidentielle 2027 — Explorateur de programmes",
     "avertissement": "Périmètre partiel, extrait d’un audit manuel. Aucun classement ni jugement global des candidats."
